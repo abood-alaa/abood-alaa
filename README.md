@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Full-Stack Web Developer</b> · React · Node.js · Django · AI-accelerated development<br>
-  📍 Ramallah, Palestine — available for remote work worldwide
+  📍 Ramallah, Palestine
 </p>
 
 <p align="center">
