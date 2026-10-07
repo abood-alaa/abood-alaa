@@ -79,6 +79,4 @@ I pair classic full-stack engineering with an AI-assisted pipeline: a coordinate
 - 📧 Email: [aboodzidiah25@gmail.com](mailto:aboodzidiah25@gmail.com)
 - 💡 Have a project in mind? Send me a message — I reply fast.
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=abood-alaa&show_icons=true&hide_border=true&theme=default" alt="GitHub stats">
-</p>
+
